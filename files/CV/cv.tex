@@ -1,119 +1,72 @@
-\documentclass{resume}
-
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=20mm,right=20mm,top=15mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{17222D}
+\definecolor{link}{HTML}{244D70}
+\usepackage[colorlinks=true,urlcolor=link]{hyperref}
+\hypersetup{pdftitle={Ye Sun -- Curriculum Vitae},pdfauthor={Ye Sun}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{empty}
+\color{ink}
+\newcommand{\cvsection}[1]{\par\addvspace{0.85\baselineskip}\textbf{\small\MakeUppercase{#1}}\par\vspace{1.1pt}\hrule height 0.35pt\vspace{3.4pt}}
+\newcommand{\cvrow}[2]{\noindent #1\hfill #2\par}
+\newcommand{\cvdetail}[1]{\noindent{\small #1}\par}
+\newcommand{\itemspace}{\par\vspace{3pt}}
 \begin{document}
+\begin{center}
+  {\LARGE\bfseries Ye Sun}\par\vspace{3pt}
+  Faculty of Economics, University of Cambridge\par
+  {\small \href{mailto:ys627@cam.ac.uk}{ys627@cam.ac.uk}\quad
+  \href{https://ye-sun-econ.github.io/}{ye-sun-econ.github.io}}
+\end{center}
+\vspace{-7pt}
 
-\name{Ye Sun}
-\contact{
-Austin Robinson Building, Sidgwick Ave, Cambridge, UK, CB3 9DD \\
-Email: \href{mailto:ys627@cam.ac.uk}{ys627@cam.ac.uk} \quad
-Website: \href{https://ye-sun-econ.github.io/}{ye-sun-econ.github.io}
-}
+\cvsection{Education}
+\cvrow{\textbf{PhD in Economics}, University of Cambridge}{2023--present (expected 2028)}
+\cvdetail{Supervisor: Vasco M. Carvalho}
+\cvrow{\textbf{MA in Computational Social Sciences}, University of Chicago}{2019--2021}
+\cvrow{\textbf{BA in Economics}, University of International Business and Economics}{2015--2019}
 
-\begin{rSection}{Education}
+\cvsection{Research Fields}
+Macroeconomics, production networks, firm dynamics, international trade
 
-\textbf{PhD in Economics}, University of Cambridge \hfill 2023–Present
-\begin{rItemize}
-    \item Supervisor: Vasco M. Carvalho \\ 
-    Professor of Economics, University of Cambridge \\ 
-    Email: \href{mailto:vmpmdc2@cam.ac.uk}{vmpmdc2@cam.ac.uk}
-\end{rItemize}
-\textbf{MA in Computational Social Sciences}, University of Chicago \hfill 2019–2021
+\cvsection{Research Papers}
+\textbf{Sourcing to Learn: Knowledge Diffusion and Endogenous Production Networks}\par
+\cvdetail{Job market paper, in progress}
+\cvdetail{I study how learning from suppliers shapes firms' sourcing decisions. In the model, supplier switching is lowest at intermediate rates of knowledge diffusion. I examine this mechanism using linked supply-chain and patent citation data.}
+\itemspace
+\textbf{\href{https://hanbaeklee.github.io/Webpage/Lee_Sun_2026.pdf}{Endogenous Plucking Through Networks: The Plucking Paradox}} (with Hanbaek Lee)\par
+\cvdetail{Firms invest in production links during expansions. The resulting networks raise normal-time output but amplify adverse productivity shocks. We use the model to study the policy trade-off between higher output and deeper downturns.}
 
-\textbf{BA in Economics}, University of International Business and Economics \hfill 2015–2019
+\cvsection{Research Experience}
+\cvrow{\textbf{Research Assistant}, University of Cambridge}{2023--present}
+\cvdetail{For Vasco M. Carvalho, Nir Jaimovich, and Sergio Rebelo. Built data pipelines for \href{https://www.janeway.econ.cam.ac.uk/sites/default/files/working-paper-pdfs/jiwp2642.pdf}{\emph{The Innovation Engel Curve}}, linking household bank and card transactions to firm records to study how spending on innovative firms varies with household income.}
+\itemspace
+\cvrow{\textbf{Predoctoral Research Assistant}, Sciences Po Paris}{2021--2023}
+\cvdetail{For Johannes Boehm and Thomas Chaney.}
+\cvrow{\textbf{Research Assistant}, University of Chicago}{2019--2021}
+\cvdetail{For Jonathan Dingel and Felix Tintelnot.}
 
-\end{rSection}
+\cvsection{Selected Presentations}
+\cvdetail{\textbf{2026:} Vienna Macro Cafe; EEA--ESEM Congress, Dublin; Society for Economic Dynamics Annual Meeting, Athens; Milan PhD Workshop, Bocconi University; Warwick Economics PhD Conference.}
+\cvdetail{\textbf{Cambridge:} Networks Workshop; Trade and Spatial Economics Workshop; PhD Macro Workshop.}
 
-\begin{rSection}{Research Fields}
-Macroeconomics, Production Networks, Firm Dynamics, International Trade
-\end{rSection}
+\cvsection{Teaching}
+\cvrow{\textbf{Teaching Assistant}, University of Cambridge}{2024--present}
+\cvdetail{R201 Advanced Macroeconomics II; PhD21 Computational Methods.}
+\cvrow{\textbf{Undergraduate Supervisor}, Sidney Sussex College, Cambridge}{2024--2025}
+\cvdetail{Economics Tripos, Paper 3.}
 
-\begin{rSection}{Working Papers}
+\cvsection{Funding and Scholarships}
+Faculty of Economics Trusts; Janeway Institute Scholarship\par
+Keynes Fund for Applied Economics (conference travel support)
 
-
-\textcolor{blue}{\textbf{Dynamic Endogenous Production Networks, Knowledge Diffusion, and Misallocation}}
-\\
-\small
-\underline{Abstract:} I study how knowledge diffusion in supplier-customer relationships influences the structure and dynamics of production networks.
-    I develop an optimal-stopping model that allows heterogeneous firms to endogenize the choice of staying with or switching away from the current supplier, 
-    not based solely on cost minimization but on the potential for future gains through knowledge sharing. 
-    The model predicts that higher rates of knowledge diffusion lead to a ``stickier'' production network. 
-    Misallocation arises due to search frictions as firms are overly patient in forming long-term relationships, but knowledge diffusion mitigates its negative effects on aggregate productivity.
-    Empirical analysis using data from Compustat's firm-level input-output data and USPTO patent data highlights the overlap between production and citation networks, showing that supplier-customer with citations tend to last longer and have bigger shares. Using an instrumental variable approach that leverages examiner leniency as an exogenous source of variation in patent citations, I find that supplier-customer relationships with knowledge diffusion experience significantly higher performance, indicating the existance of active learning. 
-
-\normalsize
-\href{https://hanbaeklee.github.io/Webpage/Lee_Sun_2026.pdf}{\textbf{Endogenous Plucking Through Networks: The Plucking Paradox}}{} (with Hanbaek Lee)
-\\
-\small
-\underline{Abstract:} We study an \textit{endogenous plucking} mechanism in a parsimonious general equilibrium model where firms choose production linkages (network intensity). In expansions, high productivity encourages denser linkages, raising efficiency and output. Yet greater connectedness amplifies adverse TFP shocks, so downturns are disproportionately severe when recessions begin from a highly connected state. The model implies \textit{network-size} and \textit{duration dependence} of shock propagation. Due to a pecuniary externality, the decentralized equilibrium underinvests in network intensity. We characterize an optimal fiscal policy that decentralizes the constrained efficient allocation and delivers a \textit{Plucking Paradox}: the planner prefers higher output in normal times even though it increases exposure to rare, severe disasters.
-
-\normalsize
-\textcolor{blue}{\textbf{Dynamic Trade Imbalances in a Gravity Model under Incomplete Markets}}
-\\
-\small
-\underline{Abstract:} TBA
-\end{rSection}
-
-\begin{rSection}{Teaching}
-
-Teaching Assistant, University of Cambridge \hfill 2024–Present
-\begin{rItemize}
-    \item R201 Advanced Macroeconomics II \\
-    PhD21 Computational Methods
-\end{rItemize}
-\end{rSection}
-
-\begin{rSection}{Research Experience}
-Research Assistant \hfill 2023–Present
-\begin{rItemize}
-    \item RA to Vasco M. Carvalho, Nir Jaimovich, and Sergio Rebelo
-\end{rItemize}
-Pre-doc, Sciences Po Paris \hfill 2021–2023
-\begin{rItemize}
-    \item RA to Johannes Boehm and Thomas Chaney
-\end{rItemize}
-Research Assistant, University of Chicago \hfill 2019–2021
-\begin{rItemize}
-    \item RA to Jonathan Dingel and Felix Tintelnot
-\end{rItemize}
-
-
-\end{rSection}
-
-\begin{rSection}{Software}
-
-\texttt{Coefplots.jl} — Publication-quality regression visualization in Julia
-
-\texttt{GLFixedEffectModels.jl} — High-dimensional fixed effects estimation in Julia
-
-\end{rSection}
-
-\begin{rSection}{Programming Skills}
-Julia, Python, STATA, \LaTeX, Git, KNITRO, Gurobi, GNU Make, Bash, MATLAB
-\end{rSection}
-
-\begin{rSection}{Presentations \& Workshops}
-External conferences
-\begin{rItemize}
-    \item 2026: SED Conference, Athens University of Economics and Business
-    \item 2026: Midwest Macro Meeting
-\end{rItemize}
-Internal seminars at University of Cambridge
-\begin{rItemize}
-    \item Networks Workshop; Trade and Spatial Economics Workshop; PhD Macro Workshop
-\end{rItemize}
-
-\end{rSection}
-\begin{rSection}{Personal Information}
-
-Nationality: Chinese
-
-Languages: Chinese (native), English (fluent), French (intermediate)
-\end{rSection}
-
-\begin{rSection}{Funding \& Scholarships}
-Faculty of Economics Trusts
-
-The Janeway Institute Scholarship
-\end{rSection}
-
+\cvsection{Software and Languages}
+\cvdetail{\textbf{Software:} Julia, Python, Stata, MATLAB, Git, LaTeX; Coefplots.jl and GLFixedEffectModels.jl.}
+\cvdetail{\textbf{Languages:} Chinese (native), English (fluent), French (intermediate).}
 \end{document}
